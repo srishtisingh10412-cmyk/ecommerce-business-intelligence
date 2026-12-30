@@ -50,6 +50,6 @@ See [`Data/dataset_source.md`]
 - **Source / Download Link:** [https://www.kaggle.com/datasets/datascikhan/e-commerce-sales-and-customer-analytics](https://www.kaggle.com/datasets/datascikhan/e-commerce-sales-and-customer-analytics)
 - **Year Downloaded:** 2026
 - **License:** CC0: Public Domain
-
+- **Note: raw data is not included because of its size**
 ## Author
 Srishti · [LinkedIn link: https://www.linkedin.com/in/srishti-b73933370/]
