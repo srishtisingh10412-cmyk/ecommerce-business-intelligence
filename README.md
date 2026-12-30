@@ -35,7 +35,7 @@ Python ([libraries]) · MySQL · Excel (PivotTables, Data Model) · Power BI (DA
 | `Data/` | Dataset source and small processed files |
 
 ## Downloads
-Large files are in the [Releases page] sha256:7db7a7c8a8ef534a43ad28a2726d05def180237930672c4587261fd6cb4f6faa: the Excel workbook.
+Large files are in the [Releases page] [sha256:7db7a7c8a8ef534a43ad28a2726d05def180237930672c4587261fd6cb4f6faa:](https://github.com/srishtisingh10412-cmyk/ecommerce-business-intelligence/releases/tag/v1.0) the Excel workbook.
 
 ## Data notes and limitations
 - Revenue is **gross**: it still includes some orders that were later cancelled (for example, a £168K order, invoice C581484).
