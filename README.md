@@ -44,7 +44,12 @@ Large files are in the [Releases page] [sha256:7db7a7c8a8ef534a43ad28a2726d05def
 - December 2011 is a partial month (data ends 9 Dec).
 
 ## Dataset
-See [`Data/dataset_source.md`](Data/dataset_source.md).
+See [`Data/dataset_source.md`]
+### Dataset
+- **Name:** E-Commerce Sales Analytics Dataset (by Shair Khan)
+- **Source / Download Link:** [https://www.kaggle.com/datasets/datascikhan/e-commerce-sales-and-customer-analytics](https://www.kaggle.com/datasets/datascikhan/e-commerce-sales-and-customer-analytics)
+- **Year Downloaded:** 2026
+- **License:** CC0: Public Domain
 
 ## Author
 Srishti · [LinkedIn link: https://www.linkedin.com/in/srishti-b73933370/]
