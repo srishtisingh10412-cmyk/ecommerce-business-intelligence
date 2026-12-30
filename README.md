@@ -35,7 +35,8 @@ Python ([libraries]) · MySQL · Excel (PivotTables, Data Model) · Power BI (DA
 | `Data/` | Dataset source and small processed files |
 
 ## Downloads
-Large files are in the [Releases page]([paste release link]): the Excel workbook and Power BI file (`.pbix`, needs Power BI Desktop on Windows).
+Large files are in the [Releases page](# ecommerce-business-intelligence
+End-to-end analysis of a UK online retailer: SQL, Python, Excel and Power BI): the Excel workbook and Power BI file (`.pbix`, needs Power BI Desktop on Windows).
 
 ## Data notes and limitations
 - Revenue is **gross**: it still includes some orders that were later cancelled (for example, a £168K order, invoice C581484).
