@@ -1,0 +1,14 @@
+### Data Files
+The dataset archive (88.59 MB) contains **5 CSV files** (89 columns total across all tables):
+
+| File Name | Description |
+| :--- | :--- |
+| `customer_master.csv` | Customer demographics, segments, and locations (25,000 unique customers, 2.23 MB) |
+| `dataset_statistics.csv` | Summary statistics for the dataset |
+| `ecommerce_sales_customer_analytics_150k.csv` | Main combined dataset with 150,000+ transactions (2021–2025) |
+| `order_items.csv` | Line-item details for orders |
+| `product_catalog.csv` | Product categories, sub-categories, brands, costs, and prices |
+
+
+- **Source / Download Link:** [https://www.kaggle.com/datasets/datascikhan/e-commerce-sales-and-customer-analytics](https://www.kaggle.com/datasets/datascikhan/e-commerce-sales-and-customer-analytics)
+- **License:** CC0: Public Domain
